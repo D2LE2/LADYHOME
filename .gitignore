@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+.env*
+.vercel
+solicitudes-visita.csv
+npm-debug.log*
+.DS_Store
